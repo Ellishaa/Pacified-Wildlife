@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "package": "com.ellisha.pacified_wildlife.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "GoalMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}
